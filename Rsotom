@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Beach Chalet – Latakia</title>
+
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#333;}
+header{
+background:url('https://images.pexels.com/photos/457882/pexels-photo-457882.jpeg') center/cover no-repeat;
+height:75vh;color:white;text-align:center;
+display:flex;flex-direction:column;justify-content:center}
+header h1{font-size:3.2em;text-shadow:2px 2px 10px #000;}
+header p{font-size:1.3em}
+.lang{position:absolute;top:20px;right:20px}
+.lang button{margin:3px;padding:6px 10px;border:none;cursor:pointer}
+section{max-width:1100px;margin:auto;padding:50px 20px}
+.price{background:#f5f5f5;padding:30px;border-radius:10px;text-align:center}
+footer{background:#002b36;color:white;text-align:center;padding:15px}
+.hidden{display:none}
+</style>
+
+<script>
+function show(lang){
+document.querySelectorAll('.langbox').forEach(e=>e.classList.add('hidden'));
+document.getElementById(lang).classList.remove('hidden');
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<div class="lang">
+<button onclick="show('de')">DE</button>
+<button onclick="show('en')">EN</button>
+<button onclick="show('ar')">AR</button>
+</div>
+<h1>Luxury Beach Chalet</h1>
+<p>Lattakia • Private Beach • Sea View</p>
+</header>
+
+<section id="de" class="langbox">
+<h2>Exklusives Chalet am Meer – Lattakia</h2>
+<p>Ein hochwertig ausgestattetes Chalet mit direktem Meerblick, privatem Strand und türkisfarbenem Wasser. Ideal für Familien und anspruchsvolle Gäste.</p>
+
+<ul>
+<li>Meerblick & privater Strand</li>
+<li>Klimatisiert & voll möbliert</li>
+<li>Parkplatz vorhanden</li>
+<li>Shopping 24/7 unter dem Chalet</li>
+<li>Transfer-Service (gegen kleinen Aufpreis)</li>
+<li>Max. 7 Personen</li>
+</ul>
+
+<div class="price">
+<h3>Preise</h3>
+<p><strong>45 $ pro Nacht</strong></p>
+<p>Endreinigung: <strong>30 $ (einmalig)</strong></p>
+<p>Check-in: 13:00 | Check-out: 12:00</p>
+</div>
+</section>
+
+<section id="en" class="langbox hidden">
+<h2>Luxury Beachfront Chalet – Lattakia</h2>
+<p>Premium chalet with direct sea view, private turquoise beach and full comfort. Perfect for relaxing holidays.</p>
+
+<ul>
+<li>Direct sea view</li>
+<li>Private beach</li>
+<li>Fully furnished & air-conditioned</li>
+<li>Parking available</li>
+<li>24/7 shopping below the chalet</li>
+<li>Transfer service available</li>
+<li>Max 7 guests</li>
+</ul>
+
+<div class="price">
+<h3>Pricing</h3>
+<p><strong>$45 per night</strong></p>
+<p>Final cleaning: <strong>$30 (one-time)</strong></p>
+<p>Check-in: 1:00 PM | Check-out: 12:00 PM</p>
+</div>
+</section>
+
+<section id="ar" class="langbox hidden" dir="rtl">
+<h2>شاليه فاخر مطل على البحر – اللاذقية</h2>
+<p>شاليه راقٍ مفروش بالكامل، إطلالة مباشرة على البحر، شاطئ خاص ومياه تركواز، مناسب للعائلات والراحة.</p>
+
+<ul>
+<li>إطلالة مباشرة عالبحر</li>
+<li>شاطئ خاص</li>
+<li>مكيّف ومفروش بالكامل</li>
+<li>باركينغ متوفر</li>
+<li>تسوق 24/24 تحت الشاليه</li>
+<li>خدمة توصيل مقابل مبلغ بسيط</li>
+<li>الحد الأقصى 7 أشخاص</li>
+</ul>
+
+<div class="price">
+<h3>الأسعار</h3>
+<p><strong>45 دولار لليلة</strong></p>
+<p>تنظيف نهائي: <strong>30 دولار (مرة واحدة)</strong></p>
+<p>تشيك إن 13:00 | تشيك أوت 12:00</p>
+</div>
+</section>
+
+<footer>
+© 2026 Luxury Chalet Latakia
+</footer>
+
+</body>
+</html>
